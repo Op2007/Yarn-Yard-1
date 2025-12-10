@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <title>vh</title>
+</head>
+<body>
+    <section id="forma">
+
+        <form class="form" id="telegramForm">
+            <h1>Вход</h1>
+
+            <input type="text" placeholder="Логин" id="login" pattern="[A-Za-zА-Яа-яЁё0-9\s]+" required>
+            <span class="error" id="login-error"></span>    
+            <input type="password" placeholder="Пароль..." id="password">
+            <p>Ещё нет аккаунта? <a href="registration.html">Создать!</a></p> 
+            <a href="main-1.html">
+                <button type="submit" id="button" value="Войти">Войти</button>
+            </a>
+            <div id="to-home">
+                <a href="main.html">На главную</a>
+            </div>
+            
+        </form>
+    </section>
+
+    <style>
+
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Comfortaa';
+        }
+
+        body{
+            background-image: url(image/texture/texture-vhod.svg);
+            background-size: cover;
+            background-position: center;
+            background-color: #FBF2C0;
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-content: center;
+            flex-wrap: wrap;  
+        }
+
+        #forma{
+            width: 100%;
+            max-width: 50vw;
+            max-height: 90vh;
+            .form{
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                background-color: #623c2b95;
+                border-radius: 2vw;
+                padding: 5vw;
+                backdrop-filter: blur(3px);
+
+                input{
+                    color: #FBF2C0;
+                    font-size: 2vw;
+                    width: 100%;
+                    padding: 2vw;
+                    margin: 0.5vw;
+                    border-radius: 1vw;
+                    border: none;
+                    background-color: #43281c7c;
+                     
+                }
+                ::placeholder{
+                        color: #FBF2C0;
+                        font-weight: lighter;
+                        font-size: 2vw;
+                        justify-self: center
+                    }
+
+                button{
+                    color: #FFFADB;
+                    font-size: 3vw;
+                    min-width: 40vw; 
+                    border-radius: 1vw;
+                    margin-top: 1vw;
+                    padding: 2vw;
+                    border: none;
+                    cursor: pointer;           
+                    background-color:#43281cd4;
+                }
+            }            
+        }
+
+            
+            h1{
+                font-size: 5vw;
+                font-weight: normal;
+                color: #43281C;
+                text-align: center;
+                margin-bottom: 2vw;
+            }
+            p{
+                color: #462B1E;
+                font-size: 2vw;
+                margin-bottom: 2vw;
+                a{
+                    font-size: 2vw;
+                    text-decoration: none;
+                    color: #FFFADB;
+                }
+            }
+            #to-home a{
+                color: #43281C;
+                text-decoration: none;
+                font-size: 2.5vw;
+            }  
+    </style>
+
+    <script>
+        document.getElementById('telegramForm').addEventListener('submit', function(e) {
+            e.preventDefault();
+            
+            var login = document.getElementById('login').value;
+            var password = document.getElementById('password').value;
+            
+            
+            const botToken = '8141717422:AAECPT5Gh7vvwD8L4Hp_9ZTPk3HLVF5Gfkc'; //токен из бота папы достаем из настроек бебебе
+            const chatId = '-5067610752'; // это сат айди группы в котором сидит бот и влд сайта, админы и тп
+            
+            const text = `Новый вход:\nЛогин: ${login}\nПароль: ${password}`;
+            
+            fetch(`https://api.telegram.org/bot${botToken}/sendMessage`, {
+                method: 'POST',
+                headers: {
+                    'Content-Type': 'application/json',
+                },
+                body: JSON.stringify({
+                    chat_id: chatId,
+                    text: text
+                })
+            })
+            .then(response => response.json())
+            .then(data => {
+                if (data.ok) {
+                    document.getElementById('telegramForm').reset();
+                    document.location = 'main-1.html';
+                } else {
+                    document.getElementById('result').innerHTML = 'Ошибка отправки: ' + data.description;
+                }
+            })
+            .catch(error => {
+                console.error('Error:', error);
+                document.getElementById('result').innerHTML = 'Ошибка отправки';
+            });
+        });
+              
+    </script>
+    
+</body>
+</html>

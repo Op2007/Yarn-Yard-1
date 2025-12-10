@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <title>scheme</title>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <h1>Yarn Yard</h1>
+        </div>
+
+        <script>
+                document.getElementById('logo').onclick = function() {
+                window.location.href = 'main-1.html';
+                };
+        </script>
+
+        <nav id="nav">
+            <input type="search" name="search" id="search" placeholder="поиск по сайту...">
+            <ul>
+                <div class="drop-menu">
+                    <div class="drop">
+                    <li><a>Схемы</a></li>
+                    <div class="drop-menu-link">
+                        <a href="#">Игрушки</a>
+                        <a href="#">Одежда</a>
+                        <a href="#">Для дома</a>
+                    </div>
+                </div>
+            </div>
+                <li><a>Избранное</a></li>
+                <li><a>Форум</a></li>
+            </ul>
+            
+            <div id="user">
+                <a href="profile.html">
+                    <img src="image/profile/icon.svg" srcset="image/profile/icon.svg 100w, image/profile/icon.svg 3500w" alt="avatar">
+                </a>
+            </div>
+        </nav>
+        
+
+        <style>
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+
+            #logo:hover{
+                cursor: pointer;
+                filter: drop-shadow(5px 4px 5px #ffffffc7);
+            }
+
+            body{
+                background-image: url(image/texture/texture-main.svg);
+                background-repeat: no-repeat;
+                background-position: center;
+                background-color: #FBF2C0;
+            }
+
+            header{
+                font-family: "Caveat";
+                color: #FFFADF;
+                background-color: #43281C;
+                border-bottom-left-radius: 3vw;
+                height: 17vh;
+                display: flex;
+                align-items: center;
+                
+                h1{
+                    font-size: 4vw;
+                    font-weight: lighter;
+                    padding: 2vw;
+                    padding-right: 7vw;
+                }
+
+                nav{
+                    display: flex;
+                    align-items: center;
+                    font-size: 2.5vw;   
+                }
+
+                input{
+                    color: #FBF2C0;
+                    font-family: "Caveat";
+                    font-size: 2vw;
+                    padding: 0.5vw;
+                    border-radius: 1vw;
+                    border: none;
+                    background-color: #683D29;
+                    min-width: 25vw;
+                    margin-right: 5vw;
+                }
+                ::placeholder{
+                    font-family: "Caveat";
+                    font-size: 2vw;
+                    color: #fffadf7a;
+                }
+
+                ul{ 
+                    li{
+                        display: inline;
+                        list-style: none;
+                        padding: 3vw;
+                        a{ cursor: pointer;}
+                    }
+                }
+            }        
+
+        .drop-menu {
+        position: relative;
+        display: inline-block;
+        }
+
+        .drop-menu-link {
+        display: none;
+        position: absolute;
+        background-color: #7a6659a7;
+        border-radius: 1vw;
+        min-width: 2vw;
+        box-shadow: 0px 8px 16px 0px rgba(238, 198, 248, 0.2);
+        z-index: 7;
+        }
+
+        .drop-menu-link a {
+            color: #FFFADF;
+            font-size: 2.5vw;
+            padding: 1vw 2vw;
+            text-decoration: none;
+            display: block;
+        }
+
+        .drop-menu-link a:hover {background-color: #fbdec0a7; border-radius: 1vw; color: #83421a;}
+        .drop-menu:hover .drop-menu-link{display: block;}
+        .drop-menu:hover .drop{color: #83421a;}
+        </style>
+    </header>
+
+    <section id="main">
+        <div id="title">
+            <h1>Коровка</h1>
+        </div>
+
+        <div id="oboznachenia">
+            <h2>Обозначения:</h2>
+            <p>КА - кольцо амигуруми <br>
+                сбн - столбик без накида <br>
+                сс - соединительный столбик <br>
+                вп - воздушная петля <br>
+                пр - прибавка <br>
+                уб - убавка <br>
+                <br>
+                *число в “()” - кол-во петель ряда
+                </p>
+        </div>
+
+        <div id="opisanie">
+            <h2>Начало вязания:</h2>
+            <h2>Голова:</h2>
+            <p>P1. 6 сбн В КА (6)* <br>
+                P2. пр ⨯6 (12) <br>
+                P3. (1 сбн, пр)⨯6 (18) <br>
+                P4. (2 сбн, пр)⨯6 (24) <br>
+                P5. (3 сбн, пр)⨯6 (30) <br>
+                P6. (4 сбн, пр)⨯6 (36) <br>
+                P7. (5 сбн, пр)⨯6 (42) <br>
+                P8-14. 42 сбн (42) **7 рядов <br>
+                вставьте глазки между 11-12 рядами с расстоянием 7 видимых петель друг от друга. <br>
+                P15. (5 сбн, уб)⨯6 (36) <br>
+                P16. (4 сбн, уб)⨯6 (30) <br>
+                P17. (З сбн, уб)⨯6 (24) <br>
+                сс, обрежьте нить и наполните голову.
+                </p>
+            <h2>Тело:</h2>
+            <p>
+                ***основным цветом <br>
+P1. 6 сбн В КА (6) <br>
+P2. пр ⨯6 (12) <br>
+Р3. (1 сбн, пр)⨯6 (18) <br>
+P4. (2 сбн, пр)⨯6 (24) <br>
+P5. (3 сбн, пр)⨯6 (30) <br>
+P6. (4 сбн, пр)⨯6 (36) <br>
+P7-12. 36 сбн (36) **6 рядов <br>
+P13. (4 сбн, уб)⨯6 (30) <br>
+P14-15. 30 сбн (30) ** 2 ряда <br>
+P16. (З сбн, уб)⨯6 (24) <br>
+P17. 24 сбн (24) 
+            </p>
+            <h2>Руки - 2шт</h2>
+            <p>
+               ***основным цветом <br>
+P1. 5 сбн в КА (5) <br>
+P2. пр ⨯5 (10) <br>
+P3-6. 10 сбн (10) **4 ряда <br>
+сс, обрежьте нить, оставив длинный конец для пришивания, наполните. <br>
+ 
+            </p>
+            <h2>Ноги - 2 шт</h2>
+            <p>
+                ***вторым цветом <br>
+P1. 6 сбн в КА (6) <br>
+P2. пр ⨯6 (12) <br>
+P3. (1 сбн, пр) ⨯6 (18) <br>
+P4-5. 18 сбн (18) **2 ряда <br>
+ <br>
+***смените на основной цвет <br>
+P6. 18 сбн (18) <br>
+P7. (4 сбн, уб)⨯3 (15) <br>
+сс, обрежьте нить, оставив р5-длинный конец для пришивания, наполните.
+
+            </p>
+            <h2>Ушки - 2 шт</h2>
+            <p>
+                ***вторым цветом <br>
+P1. 6 сбн в КА (6) <br>
+Р2. (1 сбн, пр) ⨯3 (9) <br>
+Р3. (2 сбн, пр) ⨯3 (12) <br>
+Р4. (3 сбн, пр) ⨯3 (15) <br>
+Р5-7. 15 сбн ⨯3 (15) **3 ряда <br>
+не наполняйте. Сложите пополам и провяжите сбн через обе стороны. Соедините первую и последнюю петли, чтобы придать форму. Оставьте длинный конец для пришивания.
+
+            </p>
+            <h2>Мордочка</h2>
+            <p>
+                ***розовым цветом <br>
+P1. 7 вп, со 2-й петли от крючка: 5 сбн, пр, по другой стороне цепочки: пр, 4 сбн, пр (15) <br>
+Р2. пр, 4 сбн, пр, 1 сбн, пр, 5 сбн, пр, 1 сбн (19)  <br>
+P3-4. 19 сбн (19) **2  ряда <br>
+сс, обрежьте нить, оставив длинный конец для пришивания, наполните.
+
+            </p>
+            <h2>Сборка</h2>
+            <p>
+                1. Пришейте голову к телу петля к петле.  <br>
+2. Пришейте руки прямо под головой, между Р14-17, на расстоянии 6 видимых петель друг от друга. <br>
+3 Пришейте ноги между Р5-9, на расстоянии 7 видимых петель друг от друга. <br>
+4. Мордочку пришейте между Р12-15. <br>
+5. Пришейте ушки между Р9-10, примерно на 3 петли назад от глаз. <br>
+ <br>
+PS. коровка в примере вязвлась пряжей Dolphin Baby крючком 4,5мм 
+
+
+            </p>
+        </div>
+
+        <div id="pict">
+            <img src="image/schemes/cow.svg" srcset="image/schemes/cow.svg 150w, image/schemes/cow.svg 1300w" alt="img">
+        </div>
+
+        <div id="tips">
+            <h1>рекомендации</h1>
+            <div id="tool-tip">
+                <div id="tool">
+                    <img src="image/icons/hook.svg" srcset="image/icons/hook.svg 100w, image/icons/hook.svg 1500w" alt="hook">
+                </div>
+                <div id="num-tool">
+                    <p>№5-8</p>
+                </div>   
+            </div>
+
+            <div id="yarn-tip">
+                <div id="yarn">
+                    <img src="image/icons/yarn.svg" srcset="image/icons/yarn.svg 100w, image/icons/yarn.svg 1500w" alt="yarn">
+                </div>
+                <div id="yarn-tipe">
+                    <p>Вязь меховая</p>
+                </div>
+            </div>
+        </div>
+
+        <style>
+            #main{
+                display: grid;
+                grid-template-columns: 1fr auto;
+                grid-template-rows: auto auto auto auto;
+                color: #43281C;
+                #title{
+                    background-color: #fbd7c08e;
+                    backdrop-filter: blur(2px);
+                    border-radius: 1vw;
+                    grid-column: 1/span 2;
+                    grid-row: 1;
+                    margin: 2vw;
+                    padding: 1vw;
+                    h1{
+                        font-size: 6vw;
+                        padding: 1vw;
+                    }
+                }
+                #oboznachenia{
+                    background-color: #fbd7c08e;
+                    backdrop-filter: blur(2px);
+                    border-radius: 1vw;
+                    grid-column: 1 ;
+                    grid-row: 2;
+                    max-width: 55vw;
+                    max-height: min-content;
+                    margin: 2vw;
+                    padding: 1vw;
+                    
+                }
+                #opisanie{
+                    background-color: #fbd7c08e;
+                    backdrop-filter: blur(2px);
+                    border-radius: 1vw;
+                    grid-column: 1;
+                    grid-row: 3;
+                    max-width: 50vw;
+                    margin: 2vw;
+                    padding: 1vw;
+                    margin-top: -25vw;      
+                }
+                #pict{
+                    align-items: start;
+                    grid-column: 2/ span 3;
+                    grid-row: 2;
+                    margin: 2vw;
+                }
+                #tips{
+                    display: grid;
+                    grid-template-rows: 7vw 10vw 10vw;
+                    background-color: #fbd7c08e;
+                    backdrop-filter: blur(2px);
+                    max-height: fit-content;
+                    border-radius: 2vw;
+                    margin: 2vw;
+                    grid-column: 2;
+                    grid-row: 3;
+                    h1{
+                        grid-row: 1;
+                        /* grid-column: 1 /span 2; */
+                        font-family: "Comfortaa";
+                        font-size: 5vw;
+                        justify-self: center;
+                    }
+                    
+                    #tool-tip{
+                        display: grid;
+                        grid-template-columns: 15vw 18vw;
+                        grid-row: 2;
+                        justify-self: center;
+                        align-items: center;
+                        
+                    }
+                    #yarn-tip{
+                        display: grid;
+                        grid-template-columns: 15vw 18vw;
+                        grid-row: 3;
+                        justify-self: center;
+                        align-items: center;
+                        
+                    }
+                }
+                h1, h2{
+                    font-family: "Caveat";
+                    font-size: 3vw;
+                    padding: 1vw;
+                }
+                p{
+                    font-family: "Comfortaa";
+                    font-size: 2vw;
+                    padding-left: 2vw;
+                    padding: 1vw;
+                }
+            }
+        </style>
+    </section>
+
+    <footer>
+        <div class="links-footer">
+            <div id="logo-cat">
+                <img src="image/icons/logo-cat.svg" srcset= "image/icons/logo-cat.svg 150w, image/icons/logo-cat.svg 1500w" alt="img">
+            </div>
+            
+            <div id="c-1">
+                <ul>
+                    <li><a>О нас</a></li>
+                    <li><a>Новости</a></li>
+                    <li><a>Журнал</a></li>
+                    <li><a>FAQ</a></li>
+                </ul>
+            </div>
+
+            <div id="c-2">
+                <ul>
+                    <li><a>Советы для написания схем</a></li>
+                    <li><a>Требования к фото</a></li>
+                    <li><a>Рекомендации новичкам</a></li>
+                </ul>
+            </div>
+
+            <div id="c-3">
+                <ul>
+                    <li><a>Популярные схемы</a></li>
+                    <li><a>Новинки</a></li>
+                </ul>                
+            </div>
+        </div>        
+        <style>
+            .links-footer{
+                background-color: #43281C;
+                height: 20vw;
+                display: grid;
+                grid-template-rows: auto;
+                grid-template-columns: repeat(4, 1fr);
+
+                #logo-cat{
+                    align-self: center;
+                    justify-self: center;
+                }
+
+                ul{ 
+                    li{
+                        list-style: none;
+                        font-size: 2vw;
+                        color: #FFFADF;
+                        font-family: "Caveat";
+                        padding-left: 2vw;
+                        padding-top: 1.5vw;
+                        a{ cursor: pointer;}
+                    }
+                }
+            }
+        </style>
+    </footer>
+</body>
+</html>

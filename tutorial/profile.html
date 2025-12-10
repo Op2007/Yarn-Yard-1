@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <title>profile</title>
+</head>
+<body>
+
+    <header>
+        <div id="logo">
+            <h1>Yarn Yard</h1>
+        </div>
+        <script>
+                document.getElementById('logo').onclick = function() {
+                window.location.href = 'main-1.html';
+                };
+        </script>
+        <nav id="nav">
+            <input type="search" name="search" id="search" placeholder="поиск по сайту...">
+            <ul>
+                <div class="drop-menu">
+                    <div class="drop">
+                    <li><a>Схемы</a></li>
+                    <div class="drop-menu-link">
+                        <a href="#">Игрушки</a>
+                        <a href="#">Одежда</a>
+                        <a href="#">Для дома</a>
+                    </div>
+                </div>
+            </div>
+                <li><a>Избранное</a></li>
+                <li><a>Форум</a></li>
+            </ul>
+            
+            <div id="user">
+                <a href="vhod.html">
+                    <img src="image/profile/icon.svg" srcset="image/profile/icon.svg 100w, image/profile/icon.svg 3500w" alt="avatar">
+                </a>
+            </div>
+        </nav>
+        
+        <style>
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+
+            #logo:hover{
+                cursor: pointer;
+                filter: drop-shadow(5px 4px 5px #ffffffc7);
+            }
+
+            body{
+                background-image: url(image/texture/texture-main.svg);
+                background-repeat: no-repeat;
+                background-position: center;
+                background-color: #FBF2C0;
+            }
+
+            header{
+                font-family: "Caveat";
+                color: #FFFADF;
+                background-color: #43281C;
+                border-bottom-left-radius: 3vw;
+                height: 17vh;
+                display: flex;
+                align-items: center;
+                
+                h1{
+                    font-size: 4vw;
+                    font-weight: lighter;
+                    padding: 2vw;
+                    padding-right: 7vw;
+                }
+
+                nav{
+                    display: flex;
+                    align-items: center;
+                    font-size: 2.5vw;   
+                }
+
+                input{
+                    color: #FBF2C0;
+                    font-family: "Caveat";
+                    font-size: 2vw;
+                    padding: 0.5vw;
+                    border-radius: 1vw;
+                    border: none;
+                    background-color: #683D29;
+                    min-width: 25vw;
+                    margin-right: 5vw;
+                }
+                ::placeholder{
+                    font-family: "Caveat";
+                    font-size: 2vw;
+                    color: #fffadf7a;
+                }
+
+                ul{ 
+                    li{
+                        display: inline;
+                        list-style: none;
+                        padding: 3vw;
+                        a{ cursor: pointer;}
+                    }
+                }
+            }        
+
+        .drop-menu {
+        position: relative;
+        display: inline-block;
+        }
+
+        .drop-menu-link {
+        display: none;
+        position: absolute;
+        background-color: #7a6659a7;
+        border-radius: 1vw;
+        min-width: 2vw;
+        box-shadow: 0px 8px 16px 0px rgba(238, 198, 248, 0.2);
+        z-index: 1;
+        }
+
+        .drop-menu-link a {
+            color: #FFFADF;
+        
+        font-size: 2.5vw;
+        padding: 1vw 2vw;
+        text-decoration: none;
+        display: block;
+        }
+
+        .drop-menu-link a:hover {background-color: #fbdec0a7; border-radius: 1vw; color: #83421a;}
+
+        .drop-menu:hover .drop-menu-link{display: block;}
+
+        .drop-menu:hover .drop{color: #83421a;}
+    
+        </style>
+    </header>
+    
+
+    <section id="account">
+        <h1>Личный кабинет</h1>
+        <div id="profile">
+            <div id="info">
+                 <div id="avatar">
+                <img src="image/profile/icon.svg" srcset= "image/profile/icon.svg 150w, image/profile/icon.svg 1500w" alt="img">
+            </div>
+            <div id="links">
+                <ul>
+                    <h2>"Логин/ник"</h2>
+                    <li><a>Блог</a></li>
+                    <li><a>Подписчики</a></li>
+                    <li><a>Отзывы</a></li>
+                    <li><a>Настройки профиля</a></li>
+                </ul>  
+            </div>
+            <!-- <div id="button"> -->
+                <button>Создать схему</button>
+            <!-- </div> -->   
+            </div>  
+            
+        
+
+        <div id="favorites">
+            <h3>Избранные схемы</h3>
+            
+            <div class="fav-schemes">
+                <div id="cow">
+                    <img src="image/profile/cow-mini.svg" srcset= "image/profile/cow-mini.svg 150w, image/profile/cow-mini.svg 1190w" alt="img">
+                </div>
+                <div  id="pled">
+                   <img src="image/profile/pled-aran-mini.svg" srcset= "image/profile/pled-aran-mini.svg 150w, image/profile/pled-aran-mini.svg 1190w" alt="img"> 
+                </div>
+                <div id="sweater">
+                   <img src="image/profile/sweater-romb-mini.svg" srcset= "image/profile/sweater-romb-mini.svg 150w, image/profile/sweater-romb-mini.svg 1190w" alt="img">
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+    document.getElementById('cow').onclick = function() {
+    window.location.href = 'scheme-1.html';
+    }
+    </script>
+        <style>
+            #account{
+                h1,h3{
+                    color: #43281C;
+                    font-family: "Caveat";
+                    font-weight: normal;
+                    font-size: 4vw;
+                    margin: 1.5vw;    
+                }
+                h3{font-size: 2vw;}
+            }
+
+            #profile{
+                display: grid;
+                grid-template-columns: 1fr 1fr;
+                grid-template-rows: 25vw auto;
+            }
+
+            #favorites{
+                grid-column: 2;
+                grid-row: 1/span 2;
+            }
+
+            .fav-schemes{
+                display: flex;
+                flex-direction: row;
+            }
+
+            #cow:hover, 
+            #pled:hover, 
+            #sweater:hover{
+                    filter: drop-shadow(0 0 5vw rgba(216, 165, 115, 0.653));
+                    transform: translateY(-5px);
+                }
+                
+                #info{
+                    grid-column: 1;
+                    background-color: #fff5e889;
+                    font-family: "Comfortaa";
+                    color: #43281C;
+                    backdrop-filter: blur(3px);
+                    padding: 2vw;
+                    margin: 1.5vw;
+                    width: 33vw;
+                    border-radius: 1vw;
+                    display: grid;
+                    grid-template-columns: auto auto;
+                    grid-template-rows: auto auto;
+                h2{
+                    color: #43281C;
+                    font-weight: normal;
+                    font-size: 2.5vw;
+                    padding: 0.5vw;   
+                }
+
+                ul{ 
+                    li{
+                        list-style: none;
+                        font-size: 1.3vw;
+                        padding-left: 1.5vw;
+                        a{ cursor: pointer;}
+                    }    
+                }
+                button {
+                    color: #FDF4D6;
+                    font-size: 2vw;
+                    background-color: #43281c91;
+                    font-family: "Comfortaa";
+                    border-radius: 1vw;
+                    border: none;
+                    grid-row: 2;
+                    grid-column: 1/ span 2;
+                    padding: 1.5vw;
+                    justify-self: center;
+                    align-self: center;
+                }  
+                }    
+        </style>
+
+        <section id="creatures">
+            <div id="created-schemes">
+                <h1>Созданные схемы</h1>
+                <div class="created-schemes">
+                    <div id="scheme1">
+                        <h1>Коровка</h1>
+                        <p>Очаровательная коровка, которая 
+                            будет радовать ваш глаз каждый день 
+                            или послужит отличным подарком для 
+                            вашего друга!</p>
+                        <img src="image/schemes-recommend/cow-gor.svg" alt="img">
+                    </div>
+                </div>
+                
+                <div class="created-schemes">
+                    <div id="scheme-2">
+                        <h1>Плед с аранами</h1>
+                        <p>Уютный плед для холодных вечеров с 
+                            “узором влюбленных” отогреет вас 
+                            своим теплом и укроет от всех 
+                            невзгод.</p>
+                        <img src="image/schemes-recommend/pled-aran-gor.svg" alt="img">
+                    </div>
+                </div>
+                
+                <div class="created-schemes">
+                    <div id="scheme-3">
+                        <h1>Свитер с косами..</h1>
+                        <p>Трендовый свитер, который поможет 
+                            разбавить серость этой осени и 
+                            безусловно согреет вас!</p>
+                        <img src="image/schemes-recommend/sweater-romb-gor.svg" alt="img">
+                    </div>
+                </div>
+        
+        <script>
+            document.getElementById('scheme1').onclick = function() {
+            window.location.href = 'scheme-1.html';
+            };
+        </script>
+
+        <style>
+            #creatures{
+
+                h1{
+                    color: #43281C;
+                    font-family: "Caveat";
+                    font-weight: normal;
+                    font-size: 4vw;
+                    margin: 1.5vw;
+                }
+
+                .created-schemes{
+                    display: flex;
+                    justify-content: center;
+                }
+                .created-schemes:hover{
+                    filter: drop-shadow(0 0 5vw rgba(216, 165, 115, 0.653));
+                    transform: translateY(-5px);
+                }
+
+                #scheme1,
+                #scheme-2,
+                #scheme-3{
+                    display: grid;
+                    grid-template-columns: repeat(7, 10vw);
+                    grid-template-rows: repeat(2, 9vw);
+                    background-color: #fff5e889;
+                    backdrop-filter: blur(3px);
+                    border-radius: 1.5vw;
+                    margin: 1vw;
+                    padding: 1.5vw;                    
+
+                     h1{
+                        grid-column: 1/5;
+                        grid-row: 1;
+                        font-size: 5vw;
+                        color: #43281C;
+                        font-family: "Caveat";}
+                    p{
+                        color: #43281C;
+                        font-family: "Caveat";
+                        grid-column: 1/5;
+                        grid-row: 2;
+                        font-size: 2vw;}
+                    img{
+                        grid-column: 6;
+                        grid-row: 1/span 2;
+                        width: 25vw;
+                        height: auto;
+                        justify-self: center;
+                        align-self: center;
+                    }
+                }
+            }
+        </style>
+            </div>
+        </section>
+    </section>
+    <footer>
+        <div class="links-footer">
+            <div id="logo-cat">
+                <img src="image/icons/logo-cat.svg" srcset= "image/icons/logo-cat.svg 150w, image/icons/logo-cat.svg 1500w" alt="img">
+            </div>
+            
+            <div id="c-1">
+                <ul>
+                    <li><a>О нас</a></li>
+                    <li><a>Новости</a></li>
+                    <li><a>Журнал</a></li>
+                    <li><a>FAQ</a></li>
+                </ul>
+            </div>
+
+            <div id="c-2">
+                <ul>
+                    <li><a>Советы для написания схем</a></li>
+                    <li><a>Требования к фото</a></li>
+                    <li><a>Рекомендации новичкам</a></li>
+                </ul>
+            </div>
+
+            <div id="c-3">
+                <ul>
+                    <li><a>Популярные схемы</a></li>
+                    <li><a>Новинки</a></li>
+                </ul>                
+            </div>
+        </div>        
+        <style>
+            .links-footer{
+                background-color: #43281C;
+                height: 20vw;
+                display: grid;
+                grid-template-rows: auto;
+                grid-template-columns: repeat(4, 1fr);
+
+                #logo-cat{
+                    align-self: center;
+                    justify-self: center;
+                }
+
+                ul{ 
+                    li{
+                        list-style: none;
+                        font-size: 2vw;
+                        color: #FFFADF;
+                        font-family: "Caveat";
+                        padding-left: 2vw;
+                        padding-top: 1.5vw;
+                        a{ cursor: pointer;}
+                    }
+                }
+            }
+        </style>
+    </footer>
+</body>
+</html>

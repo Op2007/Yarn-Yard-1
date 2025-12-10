@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://fonts.googleapis.com/css2?family=Comfortaa:wght@300..700&display=swap" rel="stylesheet"> 
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@400..700&family=Comfortaa:wght@300..700&display=swap" rel="stylesheet">
+    <title>main</title>
+</head>
+<body>
+    <header>
+        <div id="logo">
+            <h1>Yarn Yard</h1>
+        </div>
+
+        <script>
+                document.getElementById('logo').onclick = function() {
+                window.location.href = 'main.html';
+                };
+        </script>
+
+        <nav id="nav">
+            <input type="search" name="search" id="search" placeholder="поиск по сайту...">
+            <ul>
+                <div class="drop-menu">
+                    <div class="drop">
+                    <li><a>Схемы</a></li>
+                    <div class="drop-menu-link">
+                        <a href="#">Игрушки</a>
+                        <a href="#">Одежда</a>
+                        <a href="#">Для дома</a>
+                    </div>
+                </div>
+            </div>
+                <li><a>Избранное</a></li>
+                <li><a>Форум</a></li>
+            </ul>
+            
+            <div id="user">
+                <a href="vhod.html">
+                    <img src="image/icons/Profile.svg" srcset="image/icons/Profile.svg 100w, image/icons/Profile.svg 1800w">
+                </a>
+            </div>
+        </nav>
+        
+        <style>
+            *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            }
+
+            #logo:hover{
+                cursor: pointer;
+                filter: drop-shadow(5px 4px 5px #ffffffc7);
+            }
+
+            body{
+                background-image: url(image/texture/texture-main.svg);
+                background-repeat: no-repeat;
+                background-position: center;
+                background-color: #FBF2C0;
+            }
+
+            header{
+                font-family: "Caveat";
+                color: #FFFADF;
+                background-color: #43281C;
+                border-bottom-left-radius: 3vw;
+                height: 17vh;
+                display: flex;
+                align-items: center;
+                
+                h1{
+                    font-size: 4vw;
+                    font-weight: lighter;
+                    padding: 2vw;
+                    padding-right: 7vw;
+                }
+
+                nav{
+                    display: flex;
+                    align-items: center;
+                    font-size: 2.5vw;   
+                }
+
+                input{
+                    color: #FBF2C0;
+                    font-family: "Caveat";
+                    font-size: 2vw;
+                    padding: 0.5vw;
+                    border-radius: 1vw;
+                    border: none;
+                    background-color: #683D29;
+                    min-width: 25vw;
+                    margin-right: 5vw;
+                }
+
+                ::placeholder{
+                    font-family: "Caveat";
+                    font-size: 2vw;
+                    color: #fffadf7a;
+                }
+
+                ul{ 
+                    li{
+                        display: inline;
+                        list-style: none;
+                        padding: 3vw;
+                        a{ cursor: pointer;}
+                    }
+                }
+            }        
+
+        .drop-menu {
+        position: relative;
+        display: inline-block;
+        }
+
+        .drop-menu-link {
+        display: none;
+        position: absolute;
+        background-color: #7a6659a7;
+        border-radius: 1vw;
+        min-width: 2vw;
+        box-shadow: 0px 8px 16px 0px rgba(238, 198, 248, 0.2);
+        z-index: 7;
+        }
+
+        .drop-menu-link a {
+            color: #FFFADF;
+            font-size: 2.5vw;
+            padding: 1vw 2vw;
+            text-decoration: none;
+            display: block;
+        }
+
+        .drop-menu-link a:hover {background-color: #fbdec0a7; border-radius: 1vw; color: #83421a;}
+        .drop-menu:hover .drop-menu-link{display: block;}
+        .drop-menu:hover .drop{color: #83421a;}
+        </style>
+    </header>
+
+    <section id="hero">
+                <div id="title-1">
+                    <a>Игрушки</a>
+                </div>
+                <div id="title-2">
+                    <a>Одежда</a>
+                </div>
+                <div id="title-3">
+                    <a>Для уюта</a>
+                </div>
+        
+        
+        <div class="carousel-1">
+            <div class="slides-1">
+                <div class="slide">
+                    <img src="image/slides/cow-lil.svg" alt="img">
+                </div>
+                
+                <div class="slide">
+                    <img src="image/slides/foxie.svg" alt="img">
+                </div>
+            
+                <div class="slide">
+                    <img src="image/slides/temmie.svg" alt="img">
+                </div>
+                    
+                <div class="slide">
+                    <img src="image/slides/kitties.svg" alt="img">
+                </div>
+            </div>
+        </div>
+                                
+        
+        <div class="carousel-2">
+            <div class="slides-2">
+                <div class="slide">
+                    <img src="image/slides/skirt.svg" alt="img">
+                </div>
+
+                <div class="slide">
+                    <img src="image/slides/top.svg" alt="img">
+                </div>
+
+                <div class="slide">
+                    <img src="image/slides/sweater.svg" alt="img">
+                </div>
+
+                <div class="slide">
+                    <img src="image/slides/jilet.svg" alt="img">
+                </div>
+            </div>
+        </div>
+
+        <div class="carousel-3">
+            <div class="slides-3">
+                <div class="slide">
+                    <img src="image/slides/setka.svg" alt="img">
+                </div>
+
+                <div class="slide">
+                    <img src="image/slides/flowers.svg" alt="img">
+                </div>
+
+                <div class="slide">
+                    <img src="image/slides/star.svg" alt="img">
+                </div>
+
+                <div class="slide">
+                    <img src="image/slides/kvadratik.svg" alt="img">
+                </div>
+            </div>
+        </div>
+
+        
+
+        <style>
+            #hero{
+                display: grid;
+                grid-template-rows: repeat(7, 10vh);
+                grid-template-columns: repeat(7, 1fr);
+            }
+            .carousel-1{
+                grid-column: 2;
+                grid-row: 2;
+                z-index: 1;
+            }
+            #title-1{
+                grid-column: 2;
+                grid-row: 6;
+                z-index: 5;
+            }
+            .carousel-2{
+                grid-column: 4;
+                grid-row: 3;
+                z-index: 1;
+            }
+            #title-2{
+                grid-column: 4;
+                grid-row: 7;
+                z-index: 5;
+            }
+            .carousel-3{
+                grid-column: 6;
+                grid-row: 2;
+                z-index: 1;
+            }
+            #title-3{
+                grid-column: 6;
+                grid-row: 6;
+                z-index: 5;
+            }
+            #title-1,
+            #title-2,
+            #title-3{
+                font-family: "Comfortaa";
+                font-size: 2.5vw;
+                color: #933333;
+                text-align: center;
+            }
+
+            .carousel-1,
+            .carousel-2,
+            .carousel-3 {
+                width: 100%;
+                height: 50vh;
+                overflow: hidden;
+                cursor: pointer;
+            
+            }
+
+            .slides-1,
+            .slides-2,
+            .slides-3 {
+                display: flex;
+                flex-direction: column;
+                width: 100%;
+            }
+            .slides-1{
+                animation: slide 15s infinite ease-in-out;
+            }
+            .slides-2{
+                animation: slide 20s infinite ease-in-out;
+            }
+            .slides-3{
+                animation: slide 15s infinite ease-in-out;
+            }
+
+            .slide {
+                width: 100%;
+                height: 50vw;
+            }
+            .slide img {
+                width: 100%;
+                height: 40vh;
+                object-fit: cover;
+            }
+
+            @keyframes slide {
+                0% {transform: translateY(0); }
+                10% { transform: translateY(0); }
+                15% { transform: translateY(-25%);}
+                25% { transform: translateY(-25%);}
+                30% { transform: translateY(-50%);}
+                40% { transform: translateY(-50%);}
+                45% { transform: translateY(-75%);}
+                55% { transform: translateY(-75%);}
+                60% { transform: translateY(-75%);}
+                65% { transform: translateY(-75%);}
+                70% { transform: translateY(-50%);}
+                75% { transform: translateY(-50%); }
+                80% { transform: translateY(-25%);}
+                85% { transform: translateY(-25%);}
+                90% { transform: translateY(0%);}
+                95% { transform: translateY(0%); }
+                100% {transform: translateY(0%); }
+            }
+
+            .carousel-1:hover .slides-1,
+            .carousel-2:hover .slides-2,
+            .carousel-3:hover .slides-3 {
+                animation-play-state: paused;
+            }  
+            .carousel-1:hover,
+            .carousel-2:hover,
+            .carousel-3:hover{
+                filter: drop-shadow(0 0 3vw rgba(216, 115, 132, 0.758));
+                transform: translateY(-5px);          
+            }
+
+             
+
+        
+
+             
+        </style>
+    </section>
+    <section id="popular">
+        <h1>Популярные схемы</h1>
+                <div class="schemes-recommend">
+                    <div id="scheme-1">
+                        <h1>Коровка</h1>
+                        <p>Очаровательная коровка, которая 
+                            будет радовать ваш глаз каждый день 
+                            или послужит отличным подарком для 
+                            вашего друга!</p>
+                        <img src="image/schemes-recommend/cow-gor.svg" alt="img">
+                    </div>
+                </div>
+
+                <script>
+                    document.getElementById('scheme-1').onclick = function() {
+                    window.location.href = 'scheme.html';
+                };
+                </script>
+                
+                <div class="schemes-recommend">
+                    <div id="scheme-2">
+                        <h1>Плед с аранами</h1>
+                        <p>Уютный плед для холодных вечеров с 
+                            “узором влюбленных” отогреет вас 
+                            своим теплом и укроет от всех 
+                            невзгод.</p>
+                        <img src="image/schemes-recommend/pled-aran-gor.svg" alt="img">
+                    </div>
+                </div>
+                
+                <div class="schemes-recommend">
+                    <div id="scheme-3">
+                        <h1>Свитер с косами..</h1>
+                        <p>Трендовый свитер, который поможет 
+                            разбавить серость этой осени и 
+                            безусловно согреет вас!</p>
+                        <img src="image/schemes-recommend/sweater-romb-gor.svg" alt="img">
+                    </div>
+                </div>
+        
+
+        <style>
+            #popular{
+
+                h1{
+                    color: #43281C;
+                    font-family: "Caveat";
+                    font-weight: normal;
+                    font-size: 4vw;
+                    margin: 1.5vw;
+                }
+
+                .schemes-recommend{
+                    display: flex;
+                    justify-content: center;
+                }
+                .schemes-recommend:hover{
+                    filter: drop-shadow(0 0 5vw rgba(216, 165, 115, 0.653));
+                    transform: translateY(-5px);
+                }
+
+                #scheme-1,
+                #scheme-2,
+                #scheme-3{
+                    display: grid;
+                    grid-template-columns: repeat(7, 10vw);
+                    grid-template-rows: repeat(2, 9vw);
+                    background-color: #fff5e889;
+                    backdrop-filter: blur(3px);
+                    border-radius: 1.5vw;
+                    margin: 1vw;
+                    padding: 1.5vw;                    
+
+                     h1{
+                        grid-column: 1/5;
+                        grid-row: 1;
+                        font-size: 5vw;
+                        color: #43281C;
+                        font-family: "Caveat";}
+                    p{
+                        color: #43281C;
+                        font-family: "Caveat";
+                        grid-column: 1/5;
+                        grid-row: 2;
+                        font-size: 2vw;}
+                    img{
+                        grid-column: 6;
+                        grid-row: 1/span 2;
+                        width: 25vw;
+                        height: auto;
+                        justify-self: center;
+                        align-self: center;
+                    }
+
+                }
+            }
+        </style>
+            </div>
+        
+    </section>
+
+   
+
+    <footer>
+        <div class="links-footer">
+            <div id="logo-cat">
+                <img src="image/icons/logo-cat.svg" srcset= "image/icons/logo-cat.svg 150w, image/icons/logo-cat.svg 1500w" alt="img">
+            </div>
+            
+            <div id="c-1">
+                <ul>
+                    <li><a>О нас</a></li>
+                    <li><a>Новости</a></li>
+                    <li><a>Журнал</a></li>
+                    <li><a>FAQ</a></li>
+                </ul>
+            </div>
+
+            <div id="c-2">
+                <ul>
+                    <li><a>Советы для написания схем</a></li>
+                    <li><a>Требования к фото</a></li>
+                    <li><a>Рекомендации новичкам</a></li>
+                </ul>
+            </div>
+
+            <div id="c-3">
+                <ul>
+                    <li><a>Популярные схемы</a></li>
+                    <li><a>Новинки</a></li>
+                </ul>                
+            </div>
+        </div>        
+        <style>
+            .links-footer{
+                background-color: #43281C;
+                height: 20vw;
+                display: grid;
+                grid-template-rows: auto;
+                grid-template-columns: repeat(4, 1fr);
+
+                #logo-cat{
+                    align-self: center;
+                    justify-self: center;
+                }
+
+                ul{ 
+                    li{
+                        list-style: none;
+                        font-size: 2vw;
+                        color: #FFFADF;
+                        font-family: "Caveat";
+                        padding-left: 2vw;
+                        padding-top: 1.5vw;
+                        a{ cursor: pointer;}
+                    }
+                }
+            }
+        </style>
+    </footer>
+</body>
+</html>
